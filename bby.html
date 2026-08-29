@@ -1,0 +1,1313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hi Loraine ♡</title>
+
+<style>
+
+/* =========================
+   BASIC SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff7fb;
+    color: #5b3548;
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   OPENING SCREEN
+========================= */
+
+#intro {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    left: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 9999;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #ffe6f0 0%,
+            #f4a8c4 40%,
+            #703951 100%
+        );
+
+    transition: opacity 1s ease;
+}
+
+#intro.hide {
+    opacity: 0;
+    pointer-events: none;
+}
+
+
+/* =========================
+   FLOWER
+========================= */
+
+.flower {
+    width: 130px;
+    height: 130px;
+
+    position: relative;
+
+    margin: auto;
+
+    transform: scale(0.1);
+
+    opacity: 0;
+
+    animation: bloom 1.8s forwards;
+}
+
+.petal {
+    position: absolute;
+
+    width: 55px;
+    height: 80px;
+
+    left: 38px;
+    top: 0;
+
+    border-radius: 60% 60% 45% 45%;
+
+    background: linear-gradient(
+        135deg,
+        white,
+        #ffb3cf,
+        #e56c9b
+    );
+
+    transform-origin: center 65px;
+
+    box-shadow:
+        0 5px 20px rgba(80,20,50,0.3);
+}
+
+
+/* petals */
+
+.p1 { transform: rotate(0deg) translateY(-25px); }
+.p2 { transform: rotate(45deg) translateY(-25px); }
+.p3 { transform: rotate(90deg) translateY(-25px); }
+.p4 { transform: rotate(135deg) translateY(-25px); }
+.p5 { transform: rotate(180deg) translateY(-25px); }
+.p6 { transform: rotate(225deg) translateY(-25px); }
+.p7 { transform: rotate(270deg) translateY(-25px); }
+.p8 { transform: rotate(315deg) translateY(-25px); }
+
+
+.flower-center {
+    position: absolute;
+
+    width: 45px;
+    height: 45px;
+
+    left: 42px;
+    top: 43px;
+
+    border-radius: 50%;
+
+    background: #ffd75a;
+
+    box-shadow:
+        0 0 25px #ffe66d;
+}
+
+
+@keyframes bloom {
+
+    0% {
+        transform: scale(0.1) rotate(-30deg);
+        opacity: 0;
+    }
+
+    60% {
+        transform: scale(1.15) rotate(8deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1) rotate(0deg);
+        opacity: 1;
+    }
+}
+
+
+/* =========================
+   INTRO TEXT
+========================= */
+
+.intro-content {
+    text-align: center;
+    color: white;
+}
+
+.intro-content h1 {
+    font-family: Georgia, serif;
+
+    font-size: clamp(45px, 10vw, 80px);
+
+    font-weight: normal;
+
+    margin-top: 25px;
+}
+
+.intro-content p {
+    margin-top: 10px;
+
+    font-size: 15px;
+
+    opacity: 0.9;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+.open-button {
+
+    margin-top: 30px;
+
+    padding: 14px 30px;
+
+    border: none;
+
+    border-radius: 50px;
+
+    background: white;
+
+    color: #a3436c;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.2);
+}
+
+.open-button:hover {
+
+    transform: translateY(-4px) scale(1.05);
+
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 40px 20px;
+
+    position: relative;
+
+    background:
+
+        radial-gradient(
+            circle at 10% 20%,
+            #ffd5e5,
+            transparent 30%
+        ),
+
+        radial-gradient(
+            circle at 90% 80%,
+            #e5d4ff,
+            transparent 30%
+        ),
+
+        linear-gradient(
+            135deg,
+            #fff8fc,
+            #fce5ef,
+            #f5ebff
+        );
+}
+
+.hero-content {
+
+    max-width: 800px;
+
+}
+
+
+.small-title {
+
+    text-transform: uppercase;
+
+    letter-spacing: 4px;
+
+    font-size: 12px;
+
+    color: #a05173;
+}
+
+
+.hero h2 {
+
+    font-family: Georgia, serif;
+
+    font-weight: normal;
+
+    font-size: clamp(55px, 12vw, 110px);
+
+    line-height: 1;
+
+    color: #6c3851;
+
+    margin: 20px 0;
+
+}
+
+
+.hero h2 span {
+
+    color: #c45c87;
+
+}
+
+
+.hero p {
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    color: #6d4a5b;
+
+    max-width: 650px;
+
+    margin: auto;
+
+}
+
+
+.scroll-button {
+
+    display: inline-block;
+
+    margin-top: 35px;
+
+    text-decoration: none;
+
+    color: #a3436c;
+
+    font-size: 14px;
+
+}
+
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+.heart {
+
+    position: absolute;
+
+    font-size: 25px;
+
+    opacity: 0.4;
+
+    animation: floating 7s infinite ease-in-out;
+
+}
+
+.heart1 {
+    left: 10%;
+    top: 20%;
+}
+
+.heart2 {
+    right: 10%;
+    top: 25%;
+    animation-delay: 1s;
+}
+
+.heart3 {
+    left: 20%;
+    bottom: 15%;
+    animation-delay: 2s;
+}
+
+.heart4 {
+    right: 20%;
+    bottom: 20%;
+    animation-delay: 3s;
+}
+
+
+@keyframes floating {
+
+    50% {
+
+        transform:
+            translateY(-35px)
+            rotate(10deg);
+
+        opacity: 0.8;
+    }
+
+}
+
+
+/* =========================
+   SECTIONS
+========================= */
+
+section {
+
+    padding: 90px 20px;
+
+}
+
+
+.container {
+
+    max-width: 1050px;
+
+    margin: auto;
+
+}
+
+
+.section-title {
+
+    text-align: center;
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(40px, 7vw, 60px);
+
+    font-weight: normal;
+
+    color: #6c3851;
+
+}
+
+
+.subtitle {
+
+    text-align: center;
+
+    max-width: 650px;
+
+    margin: 15px auto 45px;
+
+    line-height: 1.8;
+
+    color: #806074;
+
+}
+
+
+/* =========================
+   PHOTO GALLERY
+========================= */
+
+.memories {
+
+    background: white;
+
+}
+
+
+.gallery {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+
+}
+
+
+.photo {
+
+    background: #f9e9f0;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 15px 40px rgba(100,40,70,0.12);
+
+    transition: 0.35s;
+
+}
+
+
+.photo:hover {
+
+    transform:
+        translateY(-10px)
+        rotate(-1deg);
+
+}
+
+
+.photo img {
+
+    width: 100%;
+
+    height: 300px;
+
+    object-fit: cover;
+
+    display: block;
+
+}
+
+
+.caption {
+
+    text-align: center;
+
+    padding: 18px;
+
+    font-size: 13px;
+
+    color: #80556a;
+
+}
+
+
+/* =========================
+   LETTER
+========================= */
+
+.letter-section {
+
+    background:
+        linear-gradient(
+            180deg,
+            #fff,
+            #fff0f6
+        );
+
+}
+
+
+.letter {
+
+    max-width: 750px;
+
+    margin: auto;
+
+    padding: 55px;
+
+    background: white;
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 25px 70px rgba(100,40,70,0.12);
+
+    border: 1px solid #f1d6e2;
+
+}
+
+
+.letter h2 {
+
+    font-family: Georgia, serif;
+
+    font-size: 48px;
+
+    font-weight: normal;
+
+    color: #6c3851;
+
+    margin-bottom: 30px;
+
+}
+
+
+.letter p {
+
+    font-size: 16px;
+
+    line-height: 2;
+
+    margin-bottom: 20px;
+
+}
+
+
+.signature {
+
+    font-family: Georgia, serif;
+
+    font-size: 25px;
+
+    color: #a64d72;
+
+    margin-top: 30px;
+
+}
+
+
+/* =========================
+   APPRECIATION SECTION
+========================= */
+
+.appreciation {
+
+    background: #703a55;
+
+}
+
+
+.appreciation .section-title {
+
+    color: white;
+
+}
+
+
+.appreciation .subtitle {
+
+    color: #f5dce7;
+
+}
+
+
+.cards {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+
+}
+
+
+.card {
+
+    text-align: center;
+
+    padding: 30px;
+
+    border-radius: 22px;
+
+    background: rgba(255,255,255,0.08);
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+}
+
+
+.card .emoji {
+
+    font-size: 35px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.card h3 {
+
+    color: white;
+
+    margin-bottom: 10px;
+
+}
+
+
+.card p {
+
+    color: #f5dce7;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+}
+
+
+/* =========================
+   FINAL SECTION
+========================= */
+
+.final {
+
+    min-height: 75vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    background:
+
+        radial-gradient(
+            circle,
+            #ffe3ee,
+            #fff8fb 70%
+        );
+
+}
+
+
+.final h2 {
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(45px, 8vw, 85px);
+
+    font-weight: normal;
+
+    color: #6c3851;
+
+}
+
+
+.final p {
+
+    max-width: 650px;
+
+    margin: 25px auto;
+
+    line-height: 1.9;
+
+    color: #765669;
+
+}
+
+
+.secret-button {
+
+    border: none;
+
+    border-radius: 50px;
+
+    padding: 15px 30px;
+
+    background: #bd5b83;
+
+    color: white;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+}
+
+
+#secretMessage {
+
+    display: none;
+
+    margin-top: 25px;
+
+    font-family: Georgia, serif;
+
+    font-size: 27px;
+
+    color: #a64d72;
+
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+
+    text-align: center;
+
+    padding: 30px;
+
+    background: #fff0f6;
+
+    color: #967080;
+
+    font-size: 12px;
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 750px) {
+
+    .gallery {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .cards {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .photo img {
+
+        height: 330px;
+
+    }
+
+    .letter {
+
+        padding: 30px 25px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================
+     OPENING SCREEN
+====================================== -->
+
+<div id="intro">
+
+    <div class="intro-content">
+
+        <!-- FLOWER -->
+
+        <div class="flower">
+
+            <span class="petal p1"></span>
+            <span class="petal p2"></span>
+            <span class="petal p3"></span>
+            <span class="petal p4"></span>
+
+            <span class="petal p5"></span>
+            <span class="petal p6"></span>
+            <span class="petal p7"></span>
+            <span class="petal p8"></span>
+
+            <span class="flower-center"></span>
+
+        </div>
+
+
+        <h1>
+            Hi Loraine ♡
+        </h1>
+
+
+        <p>
+            Wag na sad baby oki?
+        </p>
+
+
+        <button
+            class="open-button"
+            onclick="openWebsite()">
+
+            Click Here Baby :p
+
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================
+     HERO
+====================================== -->
+
+<section class="hero" id="home">
+
+
+    <div class="heart heart1">
+        ♡
+    </div>
+
+    <div class="heart heart2">
+        ♥
+    </div>
+
+    <div class="heart heart3">
+        ♡
+    </div>
+
+    <div class="heart heart4">
+        ♥
+    </div>
+
+
+    <div class="hero-content">
+
+
+        <div class="small-title">
+            
+        </div>
+
+
+        <h2>
+
+            Hello,
+
+            <span>
+                Baby
+            </span>
+
+            ♡
+
+        </h2>
+
+
+        <p>
+
+            I wanted to make you something instead of
+            simply sending another message.
+
+            So here’s a little collection of memories made especially for you just because I want to see you happy and remind you how much you mean to me.
+
+        </p>
+
+
+        <a
+            href="#memories"
+            class="scroll-button">
+
+            ↓ Scroll a little
+
+        </a>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     MEMORIES
+====================================== -->
+
+<section
+    class="memories"
+    id="memories">
+
+
+    <div class="container">
+
+
+        <h2 class="section-title">
+
+            MGA PICS NATEN NA CUTE AKO ♡
+
+        </h2>
+
+
+        <p class="subtitle">
+
+            :p
+
+        </p>
+
+
+        <div class="gallery">
+
+
+            <!-- PHOTO 1 -->
+
+            <div class="photo">
+
+                <img
+                    src="https://media.discordapp.net/attachments/828347490561818634/1543171046495096862/memory1.png?ex=6a93e588&is=6a929408&hm=d42756713baca77adf5f61f48c14d4d93156d35a5daef8285742a4cc905ab836&=&format=webp&quality=lossless&width=482&height=856"
+                    alt="Memory 1">
+
+                <div class="caption">
+
+                    Hehe mwaa
+
+                </div>
+
+            </div>
+
+
+            <!-- PHOTO 2 -->
+
+            <div class="photo">
+
+                <img
+                    src="https://media.discordapp.net/attachments/828347490561818634/1543171047539474442/memory2.png?ex=6a93e588&is=6a929408&hm=d7ef74ff042d679068a02c30d2e6ab0b0e92aba61df12e92f8bc016f79e86281&=&format=webp&quality=lossless"
+                    alt="Memory 2">
+
+                <div class="caption">
+
+                    Cute mo dto baby
+
+                </div>
+
+            </div>
+
+
+            <!-- PHOTO 3 -->
+
+            <div class="photo">
+
+                <img
+                    src="https://media.discordapp.net/attachments/828347490561818634/1543171048143327313/memory3.png?ex=6a93e588&is=6a929408&hm=a3604b54d334711e671845dd4b42097bb11c2c8d64ec425df456ab1180cfc73a&=&format=webp&quality=lossless&width=753&height=856"
+                    alt="Memory 3">
+
+                <div class="caption">
+
+                    Dto ako lng cute
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     LETTER
+====================================== -->
+
+<section class="letter-section">
+
+
+    <div class="letter">
+
+
+        <h2>
+
+            A Note For You
+
+        </h2>
+
+
+        <p>
+
+            Dear Loraine,
+
+        </p>
+
+
+        <p>
+
+           I just want you to know that while I’m courting you, one of the things I genuinely want is to see you happy. I don’t expect anything in return, and I’m not trying to rush you into anything. I just want to be someone who can make your days a little brighter, make you smile when you’re having a bad day, and remind you that you’re cared for.
+
+ I know I’m still courting you, and I don’t expect you to feel the same way right away. I just want you to know that what I feel for you is genuine. I love the way you make me smile, the way you make ordinary moments feel special, and simply the person you are.
+
+
+        </p>
+
+
+        <p>
+
+          I know I’m still courting you, and I don’t expect you to feel the same way right away. I just want you to know that what I feel for you is genuine. I love the way you make me smile, the way you make ordinary moments feel special, and simply the person you are.
+
+        </p>
+
+
+        <p>
+
+I want you to know that my intentions toward you are pure and genuine. I’m not here to play with your feelings or waste your time. Everything I’ve shown you and everything I’ve told you comes from a sincere place in my heart. I’m courting you because I genuinely like you, I care about you.
+
+        </p>
+
+
+        <p>
+
+            This is my little way of saying:
+
+            <strong>
+                You’re special to me, and I’m sincere about getting to know you.
+            </strong>
+
+            ♡
+
+        </p>
+
+
+        <div class="signature">
+
+            — From someone who likes you
+            a little more every day :p
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+
+
+
+
+<!-- =====================================
+     FINAL MESSAGE
+====================================== -->
+
+<section class="final">
+
+
+    <div>
+
+
+        <div class="small-title">
+
+            One last thing...
+
+        </div>
+
+
+        <h2>
+
+            Baby,
+
+            <br>
+
+            You Are Special. ♡
+
+        </h2>
+
+
+        <p>
+
+            I hope whenever you come back to this page,
+            it reminds you that somewhere, someone is
+            genuinely happy that you exist in their life.
+
+        </p>
+
+
+        <button
+            class="secret-button"
+            onclick="showSecret()">
+
+            Click Me 💌
+
+        </button>
+
+
+        <div id="secretMessage">
+
+            Keep smiling, Baby. 🌷
+
+            <br>
+
+            You're worth every little effort. ♡
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     FOOTER
+====================================== -->
+
+<footer>
+
+    
+
+</footer>
+
+
+
+<!-- =====================================
+     JAVASCRIPT
+====================================== -->
+
+<script>
+
+
+/* =========================
+   OPEN WEBSITE
+========================= */
+
+function openWebsite() {
+
+    const intro =
+        document.getElementById("intro");
+
+    intro.classList.add("hide");
+
+    document.body.style.overflow = "auto";
+
+}
+
+
+
+/* =========================
+   SECRET MESSAGE
+========================= */
+
+function showSecret() {
+
+    const message =
+        document.getElementById("secretMessage");
+
+    message.style.display = "block";
+
+
+    /*
+       Create floating hearts
+    */
+
+    for (let i = 0; i < 20; i++) {
+
+        const heart =
+            document.createElement("div");
+
+        heart.innerHTML =
+            ["♡", "♥", "✦", "🌸"]
+            [Math.floor(Math.random() * 4)];
+
+
+        heart.style.position = "fixed";
+
+        heart.style.left =
+            (45 + Math.random() * 10) + "%";
+
+        heart.style.top = "65%";
+
+        heart.style.fontSize =
+            (16 + Math.random() * 20) + "px";
+
+        heart.style.zIndex = "10000";
+
+        heart.style.pointerEvents = "none";
+
+
+        document.body.appendChild(heart);
+
+
+        heart.animate(
+
+            [
+
+                {
+                    transform:
+                        "translate(0,0) scale(.7)",
+
+                    opacity: 1
+
+                },
+
+                {
+
+                    transform:
+                        "translate(" +
+                        ((Math.random() - .5) * 300) +
+                        "px," +
+                        (-200 - Math.random() * 250) +
+                        "px) rotate(30deg)",
+
+                    opacity: 0
+
+                }
+
+            ],
+
+            {
+
+                duration:
+                    1300 +
+                    Math.random() * 900,
+
+                easing:
+                    "cubic-bezier(.2,.7,.2,1)"
+
+            }
+
+        ).onfinish = function () {
+
+            heart.remove();
+
+        };
+
+    }
+
+}
+
+
+/*
+   Keep page locked behind
+   opening screen.
+*/
+
+document.body.style.overflow = "hidden";
+
+
+</script>
+
+
+</body>
+</html>
